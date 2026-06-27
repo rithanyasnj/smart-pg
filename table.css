@@ -1,0 +1,53 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+h6{
+    color: aquamarine;
+    font-size: large;
+}
+.hellostyle{
+    color: aqua;
+}
+#foot{
+    color: aliceblue;
+    
+}
+h6 , .hellostyle , #foot{
+    font-size: 60px;
+}
+body{
+    background-image: url("https://i.etsystatic.com/46259084/r/il/ccd37e/5543648039/il_1588xN.5543648039_3fge.jpg");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: contain;
+    background-attachment: fixed;
+}
+.box{
+    width: 300px;
+    height:100px;
+    border:10px solid red;
+    /*padding: 50px;*/
+    padding-left:100px;
+    margin-bottom:700px;
+}
+
+
+p{
+    font-size: 24px;
+    font-weight: 100;
+    /* font-variant: small-caps; */
+    word-spacing: 10px;
+    letter-spacing: 2px;
+    text-decoration:line-through;
+    text-align:center;
+
+    /* font-style: italic; */
+}
+ /* .box {
+  font-family: "Puritan", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}*/

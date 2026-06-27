@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.containerbox{
+    background-color: purple;
+    padding-left: 100px;
+    padding-right: 100px;
+
+}
+.row1{
+    display: flex;
+    width: 100%;
+}
+.col1,.col2{
+    width: 50%;
+}
+.profilename{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: pink;
+}
+.nav h5{
+    color: white;
+}
+.nav{
+    padding-top: 30px;
+    padding-bottom: 20px;
+    display: flex;
+    gap: 20px;
+}
+.row2{
+    display: flex;
+    width: 100%;
+}
+.col3,.col4{
+    width: 50%;
+}
+.col3 h5{
+    font-size: 30px;
+    padding-top: 50px;
+    color:olivedrab;
+}
+.col3 h2{
+    padding-top: 15px;  
+    color: white;
+}
+.col3 p{
+    width: 80%;
+    padding-top: 15px;
+    color: white;
+    word-spacing: 5px;
+    letter-spacing: 2px;
+}
+.col4 img{
+    width: 70%;
+    padding-top: 50px;
+    padding-left: 50px;
+}
+.row3{
+    display: flex;
+    width: 100%;
+}
+.col5,.col6{
+    width: 50%;
+}
+.col5 img{
+    width: 70%;
+    padding-top: 50px;
+    padding-left: 50px;
+}
+.col6 h4{
+    padding-top: 50px;
+    color: white;
+}
+.col6 p{
+    width: 80%;
+    padding-top: 15px;
+    color: white;
+    word-spacing: 5px;
+    letter-spacing: 2px;
+}
+.col6 table{
+    width: 80%;
+    padding-top: 15px;
+    color: white;
+}

@@ -1,0 +1,35 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Typography */
+h6 {
+    color: aquamarine;
+}
+
+.hellostyle {
+    color: aqua;
+}
+
+#foot {
+    color: aliceblue;
+}
+
+/* Shared font size */
+h6, .hellostyle, #foot {
+    font-size: 3rem; /* scalable, responsive */
+}
+
+/* Background */
+body {
+    background-image: url("https://i.etsystatic.com/46259084/r/il/ccd37e/5543648039/il_1588xN.5543648039_3fge.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
